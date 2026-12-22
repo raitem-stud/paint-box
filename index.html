@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400..700;1,600&family=Unbounded:wght@300..500&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body style="margin:0;background:#0b0b0d">
 
@@ -22,33 +22,35 @@
     <symbol id="pb-i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 00-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="pb-i-drop" viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/></symbol>
     <symbol id="pb-i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="pb-i-photo" viewBox="0 0 32 32"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17" r="5"/></symbol>
+    <symbol id="pb-i-car" viewBox="0 0 24 24"><path d="M3 16v-4l2.5-1L8 6.5h8l2.5 4.5 2.5 1v4M3 16h18M6.5 11h11"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></symbol>
   </svg>
 
   <header class="pb-header">
     <div class="pb-wrap pb-header__row">
-      <a class="pb-logo" href="#pb-top" aria-label="PAINT BOX, в начало страницы"><img src="img/logo.svg" width="139" height="46" alt="PAINT BOX"></a>
+      <a class="pb-logo" href="#pb-top" aria-label="PAINT BOX, на главную"><img src="img/logo.svg" width="139" height="46" alt="PAINT BOX"></a>
       <nav class="pb-nav" aria-label="Основное меню">
-        <a href="#pb-prices" data-tab="body">Кузовной ремонт</a>
-        <a href="#pb-prices" data-tab="auto">Автосервис</a>
-        <a href="#pb-prices" data-tab="detailing">Детейлинг</a>
-        <a href="#pb-import">Авто из-за&nbsp;рубежа</a>
+        <div class="pb-nav__item"><a href="kuzovnoy-remont.html">Кузовные работы</a><div class="pb-drop"><ul class="pb-drop__list"><li>Ремонт после ДТП</li><li>Покраска кузова</li><li>Вмятины без&nbsp;покраски</li><li>Пакет «Антихром»</li><li>Покраска дисков</li><li>Антикор днища</li></ul></div></div>
+        <div class="pb-nav__item"><a href="avtoservis.html">Автосервис</a><div class="pb-drop"><ul class="pb-drop__list"><li>Диагностика</li><li>Плановое ТО</li><li>Ремонт двигателя</li><li>Ремонт подвески</li><li>Выхлопная система</li><li>Ремонт АКПП</li><li>Шиномонтаж</li><li>Развал-схождение</li><li>Дооснащение</li></ul></div></div>
+        <div class="pb-nav__item"><a href="detailing.html">Детейлинг</a><div class="pb-drop"><ul class="pb-drop__list"><li>Защитная плёнка PPF</li><li>Плёнка на&nbsp;стекло</li><li>Виниловая плёнка</li><li>Полировка</li><li>Керамика</li><li>Антидождь</li><li>Химчистка салона</li><li>Мойка</li><li>Тонирование стёкол</li></ul></div></div>
+        <div class="pb-nav__item"><a href="import-avto.html">Авто из-за&nbsp;рубежа</a><div class="pb-drop"><ul class="pb-drop__list"><li>Подбор автомобиля</li><li>Расчёт стоимости</li><li>Проверка автомобиля</li><li>Проверка продавца</li><li>Доставка в&nbsp;Россию</li><li>Подготовка к&nbsp;выдаче</li></ul></div></div>
         <a href="#pb-works">Работы</a>
-        <a href="#pb-faq">Вопросы</a>
+        <a>Блог</a>
         <a href="#pb-contacts">Контакты</a>
       </nav>
-      <a class="pb-phone" href="tel:+79112000000"><b>+7 (911) 200-00-00</b><span>Великий Новгород</span></a>
-      <a class="pb-btn pb-btn--s pb-header__cta" href="#pb-form"><span>Записаться</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i></a>
+      <a class="pb-phone" href="tel:+79112000000"><b>+7 (911) 200-00-00</b><span>Звонок бесплатный</span></a>
+      <a class="pb-line pb-header__cta" href="#pb-form">Записаться</a>
       <details class="pb-menu">
         <summary aria-label="Меню"><i></i><i></i></summary>
         <nav aria-label="Мобильное меню">
-          <a href="#pb-prices" data-tab="body">Кузовной ремонт</a>
-          <a href="#pb-prices" data-tab="auto">Автосервис</a>
-          <a href="#pb-prices" data-tab="detailing">Детейлинг</a>
-          <a href="#pb-import">Авто из-за&nbsp;рубежа</a>
+          <div class="pb-m"><a href="kuzovnoy-remont.html">Кузовные работы</a><button type="button" aria-expanded="false" aria-controls="pb-m0" aria-label="Услуги: кузовные работы"></button><ul class="pb-m__list" id="pb-m0" hidden><li>Ремонт после ДТП</li><li>Покраска кузова</li><li>Вмятины без&nbsp;покраски</li><li>Пакет «Антихром»</li><li>Покраска дисков</li><li>Антикор днища</li></ul></div>
+          <div class="pb-m"><a href="avtoservis.html">Автосервис</a><button type="button" aria-expanded="false" aria-controls="pb-m1" aria-label="Услуги: автосервис"></button><ul class="pb-m__list" id="pb-m1" hidden><li>Диагностика</li><li>Плановое ТО</li><li>Ремонт двигателя</li><li>Ремонт подвески</li><li>Выхлопная система</li><li>Ремонт АКПП</li><li>Шиномонтаж</li><li>Развал-схождение</li><li>Дооснащение</li></ul></div>
+          <div class="pb-m"><a href="detailing.html">Детейлинг</a><button type="button" aria-expanded="false" aria-controls="pb-m2" aria-label="Услуги: детейлинг"></button><ul class="pb-m__list" id="pb-m2" hidden><li>Защитная плёнка PPF</li><li>Плёнка на&nbsp;стекло</li><li>Виниловая плёнка</li><li>Полировка</li><li>Керамика</li><li>Антидождь</li><li>Химчистка салона</li><li>Мойка</li><li>Тонирование стёкол</li></ul></div>
+          <div class="pb-m"><a href="import-avto.html">Авто из-за&nbsp;рубежа</a><button type="button" aria-expanded="false" aria-controls="pb-m3" aria-label="Услуги: авто из-за рубежа"></button><ul class="pb-m__list" id="pb-m3" hidden><li>Подбор автомобиля</li><li>Расчёт стоимости</li><li>Проверка автомобиля</li><li>Проверка продавца</li><li>Доставка в&nbsp;Россию</li><li>Подготовка к&nbsp;выдаче</li></ul></div>
           <a href="#pb-works">Работы</a>
-          <a href="#pb-faq">Вопросы</a>
+          <a>Блог</a>
           <a href="#pb-contacts">Контакты</a>
-          <a class="pb-btn" href="#pb-form"><span>Записаться</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i></a>
+          <a class="pb-line" href="#pb-form">Записаться</a>
         </nav>
       </details>
     </div>
@@ -57,9 +59,9 @@
   <section class="pb-hero" id="pb-top"><div class="pb-hero__box">
     <img class="pb-hero__bg" src="img/hero.webp" width="2560" height="1002" alt="Чёрные BMW X5 и Zeekr под шестиугольными лампами" fetchpriority="high">
     <div class="pb-wrap pb-hero__in">
-      <h1 class="pb-title">Кузовной ремонт и&nbsp;детейлинг в&nbsp;Великом&nbsp;Новгороде</h1>
-      <p class="pb-hero__text">Чиним, красим и&nbsp;защищаем автомобили 12&nbsp;лет. Подберём и&nbsp;привезём машину из&nbsp;Китая, Кореи и&nbsp;Японии</p>
-      <a class="pb-btn pb-btn--main pb-hero__btn" href="#pb-quiz"><span>Узнать стоимость</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i><i class="pb-badge">3&nbsp;вопроса</i></a>
+      <h1 class="pb-title">Сервис полного цикла и&nbsp;импорт авто из&#8209;за&nbsp;рубежа</h1>
+      <p class="pb-hero__text">PAINT&nbsp;BOX официальный центр с&nbsp;4&nbsp;направлениями: кузовной ремонт, автосервис, детейлинг и&nbsp;доставка авто из&nbsp;Китая, Кореи и&nbsp;Японии</p>
+      <a class="pb-btn pb-btn--main pb-hero__btn" href="#pb-directions"><span>Выбрать услугу</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i></a>
       <ul class="pb-stats">
         <li><b>1800+</b><span>обслуженных автомобилей</span></li>
         <li><b>96%</b><span>клиентов рекомендуют другим</span></li>
@@ -72,7 +74,7 @@
   <section class="pb-wrap pb-dirs" id="pb-directions">
     <h2 class="pb-title">С&nbsp;чем приехать в&nbsp;PAINT&nbsp;BOX</h2>
     <div class="pb-dirs__grid">
-      <a class="pb-card" href="#pb-prices" data-tab="body">
+      <a class="pb-card" href="kuzovnoy-remont.html">
         <img src="img/kuzovnoy.webp" width="1240" height="720" loading="lazy" alt="Чёрный внедорожник на площадке PAINT BOX">
         <span class="pb-card__text">
           <b>Кузовной ремонт</b>
@@ -80,7 +82,7 @@
         </span>
         <span class="pb-card__go"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></span>
       </a>
-      <a class="pb-card" href="#pb-prices" data-tab="auto">
+      <a class="pb-card" href="avtoservis.html">
         <img src="img/autoservice.webp" width="1240" height="720" loading="lazy" alt="Механик проверяет подвеску автомобиля на подъёмнике">
         <span class="pb-card__text">
           <b>Автосервис</b>
@@ -88,7 +90,7 @@
         </span>
         <span class="pb-card__go"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></span>
       </a>
-      <a class="pb-card" href="#pb-prices" data-tab="detailing">
+      <a class="pb-card" href="detailing.html">
         <img src="img/detailing.webp" width="1240" height="720" loading="lazy" alt="Полировка чёрного капота машинкой">
         <span class="pb-card__text">
           <b>Детейлинг</b>
@@ -96,7 +98,7 @@
         </span>
         <span class="pb-card__go"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></span>
       </a>
-      <a class="pb-card" href="#pb-import">
+      <a class="pb-card" href="import-avto.html">
         <img src="img/import.webp" width="1240" height="720" loading="lazy" alt="Ключ в руке на фоне нового кроссовера">
         <span class="pb-card__text">
           <b>Импорт авто</b>
@@ -138,36 +140,19 @@
       <li><b>Подготовка и&nbsp;защита кузова</b><span>Здесь же, до&nbsp;выдачи ключей</span><em>от&nbsp;<u class="pb-todo" title="Поставьте цену">00&nbsp;000</u>&nbsp;₽</em></li>
     </ul>
     <div class="pb-prices__foot">
-      <a class="pb-btn" href="#pb-quiz"><span>Посчитать для&nbsp;моей машины</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i></a>
+      <a class="pb-btn" href="#pb-form"><span>Посчитать для&nbsp;моей машины</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i></a>
       <p>Точная сумма зависит от&nbsp;модели и&nbsp;состояния автомобиля</p>
     </div>
   </section>
 
-  <section class="pb-wrap pb-sec" id="pb-quiz">
-    <form class="pb-quiz" novalidate>
-      <h2 class="pb-title">Узнайте стоимость за&nbsp;3&nbsp;вопроса</h2>
-      <div class="pb-quiz__bar" aria-hidden="true"><i></i><i></i><i></i></div>
-      <fieldset data-step="1">
-        <legend>Что&nbsp;нужно вашей машине?</legend>
-        <div class="pb-opts"><label><input type="radio" name="service" value="Кузовной ремонт" data-key="body"><span>Кузовной ремонт</span></label><label><input type="radio" name="service" value="Автосервис" data-key="auto"><span>Автосервис</span></label><label><input type="radio" name="service" value="Детейлинг" data-key="detailing"><span>Детейлинг</span></label><label><input type="radio" name="service" value="Импорт авто" data-key="import"><span>Импорт авто</span></label></div>
-      </fieldset>
-      <fieldset data-step="2" hidden>
-        <legend>Уточните задачу</legend>
-        <div class="pb-opts" data-for="body" hidden><label><input type="radio" name="detail" value="После ДТП"><span>После ДТП</span></label><label><input type="radio" name="detail" value="Вмятина"><span>Вмятина</span></label><label><input type="radio" name="detail" value="Царапины и сколы"><span>Царапины и&nbsp;сколы</span></label><label><input type="radio" name="detail" value="Покраска"><span>Покраска</span></label></div><div class="pb-opts" data-for="auto" hidden><label><input type="radio" name="detail" value="Плановое ТО"><span>Плановое ТО</span></label><label><input type="radio" name="detail" value="Двигатель"><span>Двигатель</span></label><label><input type="radio" name="detail" value="Подвеска"><span>Подвеска</span></label><label><input type="radio" name="detail" value="Нужна диагностика"><span>Нужна диагностика</span></label></div><div class="pb-opts" data-for="detailing" hidden><label><input type="radio" name="detail" value="Защита плёнкой"><span>Защита плёнкой</span></label><label><input type="radio" name="detail" value="Полировка и керамика"><span>Полировка и&nbsp;керамика</span></label><label><input type="radio" name="detail" value="Химчистка салона"><span>Химчистка салона</span></label><label><input type="radio" name="detail" value="Тонирование"><span>Тонирование</span></label></div><div class="pb-opts" data-for="import" hidden><label><input type="radio" name="detail" value="Из Китая"><span>Из&nbsp;Китая</span></label><label><input type="radio" name="detail" value="Из Кореи"><span>Из&nbsp;Кореи</span></label><label><input type="radio" name="detail" value="Из Японии"><span>Из&nbsp;Японии</span></label><label><input type="radio" name="detail" value="Помогите выбрать"><span>Помогите выбрать</span></label></div>
-      </fieldset>
-      <fieldset data-step="3" hidden>
-        <legend>Куда прислать расчёт?</legend>
-        <div class="pb-channel"><label><input type="radio" name="channel" value="Звонок" checked><span>Звонок</span></label><label><input type="radio" name="channel" value="Telegram"><span>Telegram</span></label><label><input type="radio" name="channel" value="MAX"><span>MAX</span></label></div>
-        <div class="pb-quiz__fields">
-          <label class="pb-field"><span>Марка и&nbsp;модель</span><input type="text" name="car" autocomplete="off" placeholder="Например, Kia K5"></label>
-          <label class="pb-field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required></label>
-        </div>
-        <label class="pb-consent"><input type="checkbox" name="consent" required><span>Согласен на&nbsp;<a href="consent.html">обработку персональных данных</a> и&nbsp;с&nbsp;<a href="policy.html">политикой</a></span></label>
-        <button class="pb-btn pb-btn--main" type="submit"><span>Получить расчёт</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i><i class="pb-badge">без обязательств</i></button>
-      </fieldset>
-      <button class="pb-back" type="button" hidden>Назад</button>
-      <p class="pb-form__msg" role="status"></p>
-    </form>
+  <section class="pb-wrap pb-sec" id="pb-choose">
+    <h2 class="pb-title">Найдите раздел под&nbsp;вашу задачу</h2>
+    <div class="pb-go">
+      <a href="kuzovnoy-remont.html"><i class="pb-ico"><svg aria-hidden="true"><use href="#pb-i-drop"/></svg></i><b>Кузовной ремонт</b><span>Авария, вмятины, сколы и&nbsp;ржавчина</span><em>Перейти к&nbsp;ремонту<svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></em></a>
+      <a href="avtoservis.html"><i class="pb-ico"><svg aria-hidden="true"><use href="#pb-i-tool"/></svg></i><b>Автосервис</b><span>Поломка, плановое ТО, смена шин</span><em>Перейти в&nbsp;автосервис<svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></em></a>
+      <a href="detailing.html"><i class="pb-ico"><svg aria-hidden="true"><use href="#pb-i-shield"/></svg></i><b>Детейлинг</b><span>Блеск, защита кузова, чистый салон</span><em>Перейти в&nbsp;детейлинг<svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></em></a>
+      <a href="import-avto.html"><i class="pb-ico"><svg aria-hidden="true"><use href="#pb-i-car"/></svg></i><b>Импорт авто</b><span>Машина из&nbsp;Китая, Кореи или&nbsp;Японии</span><em>Перейти к&nbsp;импорту<svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></em></a>
+    </div>
   </section>
 
   <section class="pb-wrap pb-sec" id="pb-steps">
@@ -216,7 +201,7 @@
         <li><b>Доставим</b><span>В&nbsp;Россию, до&nbsp;нашей площадки</span></li>
         <li><b>Подготовим</b><span>Защитим кузов и&nbsp;отдадим ключи</span></li>
       </ol>
-      <a class="pb-btn" href="#pb-quiz" data-service="import"><span>Подобрать под&nbsp;мой бюджет</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i></a>
+      <a class="pb-btn" href="import-avto.html#pb-quiz"><span>Подобрать под&nbsp;мой бюджет</span><i class="pb-btn__ico"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></i></a>
     </div>
   </section>
 
@@ -228,12 +213,12 @@
         <button type="button" data-dir="1" aria-label="Следующие работы"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></button>
       </div>
     </div>
-    <div class="pb-wrap"><div class="pb-works__row" tabindex="0" aria-label="Наши работы">
+    <div class="pb-works__row" tabindex="0" aria-label="Наши работы">
       <figure class="pb-work pb-work--big"><img src="img/work-gclass.webp" width="1400" height="1094" loading="lazy" alt="Чёрный Mercedes-Benz G-Class на площадке PAINT BOX"><figcaption><b>Mercedes-Benz G-Class</b><span class="pb-todo">Напишите, что&nbsp;сделали</span></figcaption></figure>
       <figure class="pb-work pb-work--todo"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17" r="5"/></svg><span>Место для&nbsp;фото</span></div><figcaption><b>Кузов и&nbsp;покраска</b><span>Модель и&nbsp;что&nbsp;сделали</span></figcaption></figure>
       <figure class="pb-work pb-work--todo"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17" r="5"/></svg><span>Место для&nbsp;фото</span></div><figcaption><b>Детейлинг</b><span>Модель и&nbsp;что&nbsp;сделали</span></figcaption></figure>
       <figure class="pb-work pb-work--todo"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17" r="5"/></svg><span>Место для&nbsp;фото</span></div><figcaption><b>Авто из-за&nbsp;рубежа</b><span>Модель и&nbsp;что&nbsp;сделали</span></figcaption></figure>
-    </div></div>
+    </div>
   </section>
 
   <section class="pb-wrap pb-sec pb-review" id="pb-reviews">
@@ -290,6 +275,6 @@
 </div>
 <!-- FLEXBE HTML: конец -->
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

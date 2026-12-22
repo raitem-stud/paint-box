@@ -41,38 +41,40 @@
     });
   });
 
-  // Расчёт за 3 шага
-  var quiz = $('.pb-quiz'), back = $('.pb-back'), step = 1;
-  function show(n) {
-    step = n;
-    $$('fieldset', quiz).forEach(function (f) { f.hidden = +f.dataset.step !== n; });
-    $$('.pb-quiz__bar i').forEach(function (i, k) { i.classList.toggle('is-on', k < n); });
-    back.hidden = n === 1;
-    $('.pb-form__msg', quiz).textContent = '';
-  }
-  function pick(key) {
-    $$('[data-for]', quiz).forEach(function (g) { g.hidden = g.dataset.for !== key; });
-    $$('[name="detail"]', quiz).forEach(function (r) { r.checked = false; });
-    show(2);
-  }
-  // Ловим клик мышью или пальцем: стрелки клавиатуры выбирают ответ, но дальше ведёт только Enter
-  quiz.addEventListener('click', function (e) {
-    var r = e.target;
-    if (r.type !== 'radio' || (!e.detail && !e.pointerType)) return;
-    if (r.name === 'service') pick(r.dataset.key);
-    if (r.name === 'detail') show(3);
+  // Услуги в мобильном меню
+  $$('.pb-m button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var list = b.nextElementSibling;
+      list.hidden = !list.hidden;
+      b.setAttribute('aria-expanded', !list.hidden);
+    });
   });
-  quiz.addEventListener('keydown', function (e) {
-    var r = e.target;
-    if (r.type !== 'radio' || r.name === 'channel' || e.key !== 'Enter') return;
-    e.preventDefault();
-    r.checked = true;
-    if (r.name === 'service') pick(r.dataset.key); else show(3);
-    var next = $('fieldset:not([hidden]) [data-for]:not([hidden]) input, fieldset:not([hidden]) [name="channel"]', quiz);
-    if (next) next.focus();
-  });
-  back.addEventListener('click', function () { show(step - 1); });
-  show(1);
+
+  // Расчёт по шагам, есть только на страницах направлений
+  var quiz = $('.pb-quiz');
+  if (quiz) {
+    var back = $('.pb-back'), step = 1;
+    var show = function (n) {
+      step = n;
+      $$('fieldset', quiz).forEach(function (f) { f.hidden = +f.dataset.step !== n; });
+      $$('.pb-quiz__bar i').forEach(function (i, k) { i.classList.toggle('is-on', k < n); });
+      back.hidden = n === 1;
+      $('.pb-form__msg', quiz).textContent = '';
+    };
+    // Ловим клик мышью или пальцем: стрелки клавиатуры выбирают ответ, но дальше ведёт только Enter
+    quiz.addEventListener('click', function (e) {
+      if (e.target.name === 'detail' && (e.detail || e.pointerType)) show(2);
+    });
+    quiz.addEventListener('keydown', function (e) {
+      if (e.target.name !== 'detail' || e.key !== 'Enter') return;
+      e.preventDefault();
+      e.target.checked = true;
+      show(2);
+      $('[name="channel"]', quiz).focus();
+    });
+    back.addEventListener('click', function () { show(step - 1); });
+    show(1);
+  }
 
   // Плавный переход по ссылкам внутри страницы
   root.addEventListener('click', function (e) {
@@ -81,11 +83,6 @@
     var to = document.getElementById(a.getAttribute('href').slice(1));
     if (!to) return;
     e.preventDefault();
-    if (a.dataset.tab) openTab(a.dataset.tab);
-    if (a.dataset.service) {
-      $('[data-key="' + a.dataset.service + '"]', quiz).checked = true;
-      pick(a.dataset.service);
-    }
     to.scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
   });
 
