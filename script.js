@@ -89,6 +89,7 @@
   // Листание работ
   var row = $('.pb-works__row'), arrows = $$('.pb-works__nav button');
   function sync() {
+    if (!row) return;
     arrows[0].disabled = row.scrollLeft < 5;
     arrows[1].disabled = row.scrollLeft + row.clientWidth > row.scrollWidth - 5;
   }
@@ -97,7 +98,7 @@
       row.scrollBy({ left: b.dataset.dir * 400, behavior: calm ? 'auto' : 'smooth' });
     });
   });
-  row.addEventListener('scroll', sync, { passive: true });
+  if (row) row.addEventListener('scroll', sync, { passive: true });
   window.addEventListener('resize', sync);
   sync();
 
