@@ -145,14 +145,14 @@
 .pb-menu { display: none; }
 
 /* ---------- Первый экран ---------- */
-.pb-hero { padding: 0 var(--edge); }
-.pb-hero__box { position: relative; overflow: hidden; max-width: 1680px; margin: 0 auto; border-radius: var(--r-panel); background: var(--s1); }
+/* Видео на всю ширину экрана, без рамки и скруглений */
+.pb-hero__box { position: relative; overflow: hidden; background: var(--s1); }
 .pb .pb-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 50%; }
 .pb-hero__box::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: ""; position: absolute; inset: -1px; pointer-events: none;
   background:
-    linear-gradient(90deg, rgba(11, 11, 13, .88) 8%, rgba(11, 11, 13, .5) 40%, transparent 62%),
-    linear-gradient(transparent 62%, rgba(11, 11, 13, .7));
+    linear-gradient(90deg, rgba(11, 11, 13, .88) 15%, rgba(11, 11, 13, .72) 45%, transparent 75%),
+    linear-gradient(rgba(11, 11, 13, .2) 60%, rgba(11, 11, 13, .75));
 }
 .pb-hero__in { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; min-height: 720px; padding-top: 112px; padding-bottom: 32px; }
 /* Содержимое первого экрана стоит на той же сетке, что и вся страница */
@@ -396,7 +396,6 @@
 /* ---------- Ноутбук ---------- */
 @media (max-width: 1240px) {
   .pb-nav, .pb .pb-header__cta { display: none; }
-  .pb-hero .pb-wrap { padding-left: 32px; padding-right: 32px; }
   .pb-phone { margin-left: auto; }
   .pb-menu { display: block; margin-left: 20px; }
   .pb-menu summary { display: grid; align-content: center; justify-items: center; gap: 7px; width: 48px; height: 48px; border-radius: 14px; background: var(--s2); list-style: none; cursor: pointer; }
@@ -458,7 +457,6 @@
   .pb .pb-title { font-size: 23px; line-height: 1.24; }
   .pb .pb-hero .pb-title, .pb .pb-sub .pb-title { font-size: 25px; line-height: 1.2; }
   .pb .pb-final .pb-title { font-size: 22px; }
-  .pb-hero .pb-wrap { padding-left: 16px; padding-right: 16px; }
   .pb-header__row { height: 76px; }
   .pb-menu { margin-left: 14px; }
   .pb-menu nav { top: 72px; padding: 12px 16px 16px; }

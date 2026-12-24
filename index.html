@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400..700;1,600&family=Unbounded:wght@300..500&display=swap">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body style="margin:0;background:#0b0b0d">
 
@@ -57,7 +57,10 @@
   </header>
 
   <section class="pb-hero" id="pb-top"><div class="pb-hero__box">
-    <img class="pb-hero__bg" src="img/hero.webp" width="2560" height="1002" alt="Чёрные BMW X5 и Zeekr под шестиугольными лампами" fetchpriority="high">
+    <video class="pb-hero__bg" poster="img/hero-poster.webp" width="1920" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Работы PAINT BOX: оклейка плёнкой, подготовка кузова, ремонт, полировка и мойка">
+      <source src="img/hero-mobile.mp4" type="video/mp4" media="(max-width: 640px)">
+      <source src="img/hero.mp4" type="video/mp4">
+    </video>
     <div class="pb-wrap pb-hero__in">
       <h1 class="pb-title">Сервис полного цикла и&nbsp;импорт авто из&#8209;за&nbsp;рубежа</h1>
       <p class="pb-hero__text">PAINT&nbsp;BOX официальный центр с&nbsp;4&nbsp;направлениями: кузовной ремонт, автосервис, детейлинг и&nbsp;доставка авто из&nbsp;Китая, Кореи и&nbsp;Японии</p>
@@ -75,7 +78,7 @@
     <h2 class="pb-title">С&nbsp;чем приехать в&nbsp;PAINT&nbsp;BOX</h2>
     <div class="pb-dirs__grid">
       <a class="pb-card" href="kuzovnoy-remont.html">
-        <img src="img/kuzovnoy.webp" width="1240" height="720" loading="lazy" alt="Чёрный внедорожник на площадке PAINT BOX">
+        <img src="img/real-kuzovnoy.webp" width="1240" height="747" loading="lazy" alt="Мастер проверяет вмятину на двери под лампой">
         <span class="pb-card__text">
           <b>Кузовной ремонт</b>
           <span>Ремонт, покраска и&nbsp;удаление вмятин</span>
@@ -83,7 +86,7 @@
         <span class="pb-card__go"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></span>
       </a>
       <a class="pb-card" href="avtoservis.html">
-        <img src="img/autoservice.webp" width="1240" height="720" loading="lazy" alt="Механик проверяет подвеску автомобиля на подъёмнике">
+        <img src="img/real-autoservice.webp" width="1240" height="747" loading="lazy" alt="Два механика ремонтируют ходовую автомобиля на подъёмнике">
         <span class="pb-card__text">
           <b>Автосервис</b>
           <span>Двигатель, шиномонтаж и&nbsp;дооснащение</span>
@@ -91,7 +94,7 @@
         <span class="pb-card__go"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></span>
       </a>
       <a class="pb-card" href="detailing.html">
-        <img src="img/detailing.webp" width="1240" height="720" loading="lazy" alt="Полировка чёрного капота машинкой">
+        <img src="img/real-detailing.webp" width="1240" height="747" loading="lazy" alt="Мастер полирует кузов чёрного BMW машинкой">
         <span class="pb-card__text">
           <b>Детейлинг</b>
           <span>Плёнка, полировка и&nbsp;керамика</span>
@@ -99,7 +102,7 @@
         <span class="pb-card__go"><svg aria-hidden="true"><use href="#pb-i-arrow"/></svg></span>
       </a>
       <a class="pb-card" href="import-avto.html">
-        <img src="img/import.webp" width="1240" height="720" loading="lazy" alt="Ключ в руке на фоне нового кроссовера">
+        <img src="img/real-import.webp" width="1240" height="747" loading="lazy" alt="Белый Volkswagen T-Roc в Китае">
         <span class="pb-card__text">
           <b>Импорт авто</b>
           <span>Подбор, проверка и&nbsp;доставка</span>
@@ -192,7 +195,7 @@
   </section>
 
   <section class="pb-wrap pb-sec pb-import" id="pb-import">
-    <div class="pb-import__photo"><img src="img/import.webp" width="1240" height="720" loading="lazy" alt="Ключ в руке на фоне нового кроссовера"></div>
+    <div class="pb-import__photo"><img src="img/real-import-2.webp" width="1200" height="900" loading="lazy" alt="Белый Volkswagen T-Roc в Китае, вид сзади"></div>
     <div class="pb-import__text">
       <h2 class="pb-title">Привезём авто из&nbsp;Китая, Кореи и&nbsp;Японии</h2>
       <ol>
@@ -215,8 +218,8 @@
     </div>
     <div class="pb-works__row" tabindex="0" aria-label="Наши работы">
       <figure class="pb-work pb-work--big"><img src="img/work-gclass.webp" width="1400" height="1094" loading="lazy" alt="Чёрный Mercedes-Benz G-Class на площадке PAINT BOX"><figcaption><b>Mercedes-Benz G-Class</b><span class="pb-todo">Напишите, что&nbsp;сделали</span></figcaption></figure>
-      <figure class="pb-work pb-work--todo"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17" r="5"/></svg><span>Место для&nbsp;фото</span></div><figcaption><b>Кузов и&nbsp;покраска</b><span>Модель и&nbsp;что&nbsp;сделали</span></figcaption></figure>
-      <figure class="pb-work pb-work--todo"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17" r="5"/></svg><span>Место для&nbsp;фото</span></div><figcaption><b>Детейлинг</b><span>Модель и&nbsp;что&nbsp;сделали</span></figcaption></figure>
+      <figure class="pb-work"><img src="img/work-ram.webp" width="900" height="984" loading="lazy" alt="Серый Dodge Ram во время оклейки плёнкой"><figcaption><b>Dodge Ram</b><span>Оклейка защитной плёнкой</span></figcaption></figure>
+      <figure class="pb-work"><img src="img/work-ninja.webp" width="900" height="994" loading="lazy" alt="Мастер оклеивает плёнкой зелёный бак Kawasaki Ninja"><figcaption><b>Kawasaki Ninja</b><span>Оклейка антигравийной плёнкой</span></figcaption></figure>
       <figure class="pb-work pb-work--todo"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17" r="5"/></svg><span>Место для&nbsp;фото</span></div><figcaption><b>Авто из-за&nbsp;рубежа</b><span>Модель и&nbsp;что&nbsp;сделали</span></figcaption></figure>
     </div>
   </section>
@@ -275,6 +278,6 @@
 </div>
 <!-- FLEXBE HTML: конец -->
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
