@@ -1,4 +1,6 @@
 /* PAINT BOX, главная и страницы направлений. Стиль из ui-kit.html. Все цвета, шрифты и размеры задаются здесь. */
+/* Seenonim, автор Рита Колмыкова (behance.net/margaritt1), лицензия CC BY. Переведён в woff2, добавлены неразрывные пробел и дефис */
+@font-face { font-family: "Seenonim"; src: url("fonts/seenonim.woff2") format("woff2"); font-weight: 300 500; font-display: swap; }
 .pb {
   /* Фон: от глубокого к ближнему. Глубину даёт тон, рамок нет */
   --bg: #0b0b0d;
@@ -18,7 +20,7 @@
   --line: rgba(255, 255, 255, .1);
   --bad: #f29f8b;
   /* Шрифты */
-  --head: "Unbounded", Arial, sans-serif;
+  --head: "Seenonim", Arial, sans-serif;
   --body: "Mulish", Arial, sans-serif;
   /* Скругления: чем крупнее предмет, тем больше */
   --r-tag: 8px;
@@ -584,7 +586,7 @@
 @media (max-width: 640px) {
   .pb { --sec: 72px; --edge: 8px; --r-panel: 24px; --side: 16px; }
   .pb .pb-title { font-size: 23px; line-height: 1.24; }
-  .pb .pb-hero .pb-title, .pb .pb-sub .pb-title { font-size: 25px; line-height: 1.2; }
+  .pb .pb-hero .pb-title, .pb .pb-sub .pb-title { font-size: clamp(21px, 6.1vw, 25px); line-height: 1.2; }
   .pb .pb-final .pb-title { font-size: 22px; }
   .pb-header__row { height: 76px; }
   .pb-menu { margin-left: 14px; }
@@ -715,7 +717,7 @@
   .pb-phone b { font-size: 10.5px; }
   .pb-menu { margin-left: 10px; }
   .pb .pb-title { font-size: 21px; }
-  .pb .pb-hero .pb-title, .pb .pb-sub .pb-title { font-size: 23px; }
+  .pb .pb-hero .pb-title, .pb .pb-sub .pb-title { font-size: 22px; }
   .pb .pb-btn { gap: 10px; padding-left: 18px; font-size: 15px; }
 }
 @media (max-width: 340px) {

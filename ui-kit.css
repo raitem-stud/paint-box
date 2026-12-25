@@ -1,4 +1,6 @@
 /* PAINT BOX, UI-кит. Все значения берутся только из этих переменных. */
+/* Seenonim, автор Рита Колмыкова (behance.net/margaritt1), лицензия CC BY. Переведён в woff2, добавлены неразрывные пробел и дефис */
+@font-face { font-family: "Seenonim"; src: url("fonts/seenonim.woff2") format("woff2"); font-weight: 300 500; font-display: swap; }
 .ui {
   /* Фон: от глубокого к ближнему. Глубину даёт тон, рамок нет */
   --bg: #0b0b0d;
@@ -21,7 +23,7 @@
   --ok: #93cba6;
   --bad: #f29f8b;
   /* Шрифты */
-  --head: "Unbounded", Arial, sans-serif;
+  --head: "Seenonim", Arial, sans-serif;
   --body: "Mulish", Arial, sans-serif;
   /* Скругления: чем крупнее предмет, тем больше */
   --r-tag: 8px;
