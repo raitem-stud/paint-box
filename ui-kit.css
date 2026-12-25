@@ -50,8 +50,8 @@
 
 /* ---------- Текст ---------- */
 .ui-h1, .ui-h2, .ui-h3 { color: var(--t1); font-family: var(--head); font-weight: 350; text-wrap: balance; }
-.ui-h1 { font-size: 44px; line-height: 1.14; letter-spacing: -.01em; }
-.ui-h2 { font-size: 34px; line-height: 1.18; letter-spacing: -.01em; }
+.ui-h1 { font-size: 38px; line-height: 1.15; letter-spacing: -.01em; text-transform: uppercase; }
+.ui-h2 { font-size: 30px; line-height: 1.15; letter-spacing: -.01em; text-transform: uppercase; }
 .ui-h3 { font: 600 22px/1.25 var(--body); }
 .ui-metal { width: fit-content; background: var(--metal-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .ui-lead { font-size: 18px; line-height: 1.5; }
@@ -257,8 +257,8 @@
 @media (hover: hover) { .ui-row:hover { background: var(--s2); } }
 
 @media (max-width: 640px) {
-  .ui-h1 { font-size: 26px; line-height: 1.2; }
-  .ui-h2 { font-size: 23px; line-height: 1.24; }
+  .ui-h1 { font-size: 22px; }
+  .ui-h2 { font-size: 20px; }
   .ui-num { font-size: 26px; }
   .ui-panel { padding: 24px 16px; border-radius: 24px; }
   .ui-car { padding: 20px; }
