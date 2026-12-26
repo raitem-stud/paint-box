@@ -330,7 +330,7 @@
 .pb-foot__tel { margin-top: 10px; color: var(--t1); font-size: 18px; font-weight: 600; white-space: nowrap; }
 .pb-foot__nav { display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 32px; }
 .pb-footer a { transition: color var(--base); }
-.pb-foot__nav a { display: block; padding: 5px 0; line-height: 1.35; }
+.pb-foot__nav a, .pb-foot__nav li span { display: block; padding: 5px 0; line-height: 1.35; }
 .pb .pb-foot__head { color: var(--t1); font-size: 16px; font-weight: 600; }
 .pb-foot__nav ul { margin-top: 6px; }
 .pb-foot__main { display: grid; align-content: start; gap: 6px; }
